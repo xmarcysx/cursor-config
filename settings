@@ -1,0 +1,64 @@
+{
+  "window.commandCenter": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.fontFamily": "Cascadia Code, Consolas, 'Courier New', monospace",
+  "editor.tabSize": 2,
+  "terminal.integrated.fontFamily": "MesloLGM Nerd Font",
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.customGlyphs": true,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
+  "files.autoSaveDelay": 1000,
+
+  // Prettier jako domyślny formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  // "editor.formatOnSave": true,
+
+  // <— klucz: "explicit" = uruchamiaj TYLKO na manualny zapis (Ctrl+S), nie przy auto-save
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit",
+    "source.fixAll.eslint": "explicit"
+  },
+
+  // ESLint używamy do fixów, a nie jako formatter
+  "eslint.format.enable": false,
+  "eslint.validate": ["typescript", "javascript", "html"],
+
+  // Prettier bierze config z repo (nie formatuje „po swojemu”, jeśli configu brak)
+  "prettier.requireConfig": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "editor.cursorBlinking": "expand",
+
+  "[html]": {
+    "editor.formatOnSave": false
+  },
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "git.mergeEditor": true,
+  "workbench.colorTheme": "GitHub Dark Default",
+  "git.replaceTagsWhenPull": true,
+  "git.openRepositoryInParentFolders": "never",
+  "cursor.composer.usageSummaryDisplay": "always",
+  "gitlens.views.commitDetails.files.layout": "list",
+  "window.autoDetectColorScheme": false,
+
+  //GITLENS
+  "gitlens.blame.format": "${author} • ${date}",
+  "gitlens.blame.dateFormat": "YYYY-MM-DD HH:mm",
+  "gitlens.blame.compact": false,
+  "gitlens.blame.avatars": false,
+  "gitlens.currentLine.enabled": true,
+  "gitlens.currentLine.format": "${author} • ${date} • ${message}",
+  "gitlens.currentLine.dateFormat": "YYYY-MM-DD HH:mm",
+  "gitlens.codeLens.enabled": false,
+  "gitlens.ai.model": "gitkraken",
+  "gitlens.ai.gitkraken.model": "gemini:gemini-2.5-flash",
+  "diffEditor.hideUnchangedRegions.enabled": true,
+  "diffEditor.ignoreTrimWhitespace": false,
+
+  "files.eol": "\r\n",
+  "prettier.endOfLine": "crlf",
+  "gitlens.graph.details.location": "auto",
+  "gitlens.graph.sidebar.pinned": true,
+  "gitlens.graph.changesColumn.enabled": true,
+  "gitlens.graph.layout": "editor"
+}
